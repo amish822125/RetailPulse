@@ -4,6 +4,10 @@
 
 RetailPulse is a Python-based retail analytics dashboard for sales analysis, demand prediction, inventory insights, and customer analytics.
 
+## Live Demo
+
+[Open RetailPulse on Streamlit](https://amish822125-retailpulse-appapp-uiy3ue.streamlit.app/)
+
 ## Features
 
 - Overview Dashboard
@@ -59,3 +63,4 @@ To demonstrate how data analytics and machine learning can support retail busine
 ## Author
 
 Developed as a Data Science & Analytics internship project.
+
